@@ -18,7 +18,7 @@ Restructure the Agricultural Census database, dms_ine, following the exercise's 
 
 ## Files
 
-- `Exercise_13_Jeremiah_Ameh.sql` — SQL statements, answers, and verification queries.
+- `Exercise_13_Jeremiah_Ameh.sql` - SQL statements, answers, and verification queries.
 
 ## How to run
 
